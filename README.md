@@ -1,11 +1,13 @@
 # Los Angeles Urban Heat Analysis
 
-[insert photo]
-
-photo caption:
+<p align="center">
+  <img src="images/la28.jpeg" width="600" alt="Los Angeles 2028 Olympics">
+  <br>
+  <a href="https://www.olympics.com/ioc/news/la28-event-programme-marks-strong-commitment-towards-innovation-and-gender-equality">International Olympic Committee</a>
+</p>
 
 ## About
-This repository contains a notebook `la-urban-heat.ipynb` visualizing ...
+This repository contains a notebook `la-urban-heat.ipynb` to explore urban heat as it pertains to Los Angeles 2028 Olympics facilities. The analysis utilizes Landsat surface temperature data and urban area Census data to ask: On a clear summer day, which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole, and by how much?
 
 ## Repository Structure
 
@@ -20,16 +22,13 @@ la-urban-heat-analysis
 
 ## Data access
 **Landsat Collection 2 Level-2 surface temperature**
-The `landsat-c2-l2` collection was downloaded from the [Microsoft Planetary Computer STAC catalog](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) and used locally.
-
-Data files:
-* `[INSERT]`
+The `landsat-c2-l2` collection was accessed from the [Microsoft Planetary Computer STAC catalog](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) using `pystac-client`.
 
 **Los Angeles urban area**
 The urban area polygons were downloaded from the [Census Bureau’s 2026 TIGER/Line shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341) and used locally. 
 
 Data files:
-* `[INSERT]`
+* `tl_2026_us_uac20.shp`
 
 **LA28 facilities**
 The CSV file with the 19 permanent, on-land LA28 competition facilities in the Los Angeles area (and their approximate coordinates) was downloaded [here](https://drive.google.com/drive/folders/1USqhiMLyN8GE05B8WJmHabviJGnmAsLP?usp=sharing) and used locally. The list comes from the [official LA28 venue list](https://la28.org/en/games-plan/venues.html), cross-referenced with [venue status on Wikipedia](https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics), and compiled by the EDS 220 teaching team. 
