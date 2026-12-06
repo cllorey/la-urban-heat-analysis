@@ -37,7 +37,7 @@ Data files:
 * `la28-facilities.csv`
 
 ## Authors
-[Courtney Lorey](https://github.com/cllorey/cll214final), Bren School of Environmental Science & Management, University of California, Santa Barbara
+[Courtney Lorey](https://github.com/cllorey), Bren School of Environmental Science & Management, University of California, Santa Barbara
 
 This code and data is based on exercises from [Carmen Galaz-Garcia](https://github.com/carmengg) for [EDS 220: Working with Environmental Datasets](https://meds-eds-220.github.io/MEDS-eds-220-course/).
 
