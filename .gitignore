@@ -1,9 +1,6 @@
 # Ignore data folder
 data/
 
-# Ignore images folder
-images/
-
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

@@ -13,8 +13,8 @@ This repository contains a notebook `la-urban-heat.ipynb` to explore urban heat 
 
 ```
 la-urban-heat-analysis
+├── images
 ├── .gitignore
-    ├── images
     └── data
 ├── la-urban-heat.ipynb
 └── README.md
