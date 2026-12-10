@@ -50,3 +50,6 @@ U.S. Census Bureau, “TIGER/Line Shapefiles: 2020 Census Urban Areas (2026).”
 LA28, “Venues,” LA28. 2026. Available: https://la28.org/en/games-plan/venues.html. [Accessed: Nov. 24, 2026]
 
 Wikipedia contributors, “Venues of the 2028 Summer Olympics and Paralympics,” Wikipedia. 2026. Available: https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics. [Accessed: Nov. 24, 2026]
+
+UCSB Bren School, “EDS 220 – Working with Environmental Datasets.” University of California, Santa Barbara, 2026. Available: https://meds-eds-220.github.io/MEDS-eds-220-course/. [Accessed: Dec. 9, 2026]
+
